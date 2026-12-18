@@ -133,10 +133,12 @@ sections:
       text: |-
         ### Artistic work
 
-        #### EPs and singles
+        #### Trumpet Player
+
+        ##### EPs and singles
 
         **Tropidurus cerratensis** (EP, 2024)<br>
-        Orquestra Camaleônica Calango Careta. Recorded in Brasília in the second half of 2023 and released on March 2, 2024. I play the trumpet.
+        Orquestra Camaleônica Calango Careta. Recorded in Brasília in the second half of 2023 and released on March 2, 2024.
 
         1. **O Contrato**<br>Composer: Carlos Eduardo Rodrigues Veloso
         2. **Magrela**<br>Composer: Carlos Eduardo Rodrigues Veloso

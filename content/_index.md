@@ -132,10 +132,12 @@ sections:
       text: |-
         ### Produção Artística
 
-        #### EPs e Singles
+        #### Trompetista
+
+        ##### EPs e Singles
 
         **Tropidurus cerratensis** (EP, 2024)<br>
-        Orquestra Camaleônica Calango Careta. Gravado em Brasília no 2º semestre de 2023 e lançado em 2 de março de 2024. Participo no trompete.
+        Orquestra Camaleônica Calango Careta. Gravado em Brasília no 2º semestre de 2023 e lançado em 2 de março de 2024.
 
         1. **O Contrato**<br>Compositor: Carlos Eduardo Rodrigues Veloso
         2. **Magrela**<br>Compositor: Carlos Eduardo Rodrigues Veloso
