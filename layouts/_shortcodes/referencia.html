@@ -1,0 +1,9 @@
+{{- /* Cartão de referência: o cartão abre a página institucional; o botão @ abre o e-mail. */ -}}
+<div class="ref-card">
+  <a class="ref-nome" href="{{ .Get "url" | safeURL }}" target="_blank" rel="noopener">{{ .Get "nome" }}</a>
+  <p class="ref-cargo">{{ .Get "cargo" }}</p>
+  <p>{{ .Get "inst" }}</p>
+  <p>{{ .Get "titulo" }}</p>
+  <p class="ref-vinculo">{{ .Get "vinculo" }}</p>
+  <a class="ref-email" href="mailto:{{ .Get "email" }}">{{ partial "functions/get_icon" (dict "name" "at-symbol" "attributes" "class=\"w-5 h-5\" aria-hidden=\"true\"") }}<span>{{ .Get "email" }}</span></a>
+</div>

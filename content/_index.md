@@ -27,6 +27,21 @@ sections:
         size: medium
         shape: circle
   - block: markdown
+    id: referencias
+    content:
+      title: Referências
+      text: |-
+        <div class="refs">
+        {{< referencia nome="Carlos Alberto Ramos" cargo="Professor adjunto" inst="Departamento de Economia, Universidade de Brasília (UnB)" titulo="Doutor em Economia, Université Paris 13" vinculo="Orientador da monografia em Economia e coorientador da monografia em Engenharia de Produção. Orientador na monitoria de Tópicos Avançados em Economia Matemática e no projeto Taxa de Participação e Pandemia." email="carlosal@unb.br" url="https://economia.unb.br/carlos-alberto-ramos/" >}}
+        {{< referencia nome="Michael Christian Lehmann" cargo="Professor associado" inst="Departamento de Economia, Universidade de Brasília (UnB)" titulo="Doutor em Economia, Paris School of Economics" vinculo="Professor da disciplina Economia do Setor Público (2º semestre de 2025)." email="clehmann@unb.br" url="https://economia.unb.br/michael-christian-lehmann/" >}}
+        {{< referencia nome="Alexandre Andrada" cargo="Professor" inst="Departamento de Economia, Universidade de Brasília (UnB)" titulo="Doutor em Economia, Universidade de São Paulo (USP)" vinculo="Orientador na monitoria de História do Pensamento Econômico (1º semestre de 2026)." email="afsa@unb.br" url="https://economia.unb.br/alexandre-flavio-silva-andrada/" >}}
+        {{< referencia nome="Geovana Lorena Bertussi" cargo="Professora associada" inst="Departamento de Economia, Universidade de Brasília (UnB)" titulo="Doutora em Economia, Universidade de Brasília (UnB)" vinculo="Orientadora na monitoria de Macroeconomia 1 (2022)." email="geovanalorena@unb.br" url="https://economia.unb.br/geovana-lorena-bertussi/" >}}
+        {{< referencia nome="Lucas Conque Seco Ferreira" cargo="Professor" inst="Departamento de Matemática, Universidade de Brasília (UnB)" titulo="Doutor em Matemática, Universidade Estadual de Campinas (Unicamp)" vinculo="Orientador na tutoria de Introdução à Álgebra Linear (desde abril de 2026)." email="lseco@unb.br" url="https://mat.unb.br/index.php/pessoas/docentes/41-lucas-c-seco-ferreira" >}}
+        {{< referencia nome="Lucas Ferreira Mation" cargo="Coordenador-geral de Ciência de Dados e Tecnologia da Informação" inst="Instituto de Pesquisa Econômica Aplicada (Ipea); professor no Instituto Brasileiro de Ensino, Desenvolvimento e Pesquisa (IDP)" titulo="Mestre em Economia, PUC-Rio; doutorando, University of Chicago" vinculo="Supervisor no IpeaData-Lab (desde maio de 2023) e orientador na monitoria de Métodos Quantitativos em Economia, no IDP (desde 2024)." email="lucas.mation@ipea.gov.br" url="https://www.ipea.gov.br/portal/quem-e-quem-cat/13684-coordenador-ger-ciencia-dados-tecnologia-informacao" >}}
+        </div>
+    design:
+      columns: '1'
+  - block: markdown
     id: pesquisa
     content:
       title: Pesquisa

@@ -2,6 +2,9 @@ main:
   - name: Home
     url: en/
     weight: 10
+  - name: References
+    url: en/#referencias
+    weight: 15
   - name: Research
     url: en/#pesquisa
     weight: 20

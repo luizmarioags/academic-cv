@@ -2,6 +2,9 @@ main:
   - name: Início
     url: /
     weight: 10
+  - name: Referências
+    url: /#referencias
+    weight: 15
   - name: Pesquisa
     url: /#pesquisa
     weight: 20

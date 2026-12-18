@@ -26,6 +26,21 @@ sections:
         size: medium
         shape: circle
   - block: markdown
+    id: referencias
+    content:
+      title: References
+      text: |-
+        <div class="refs">
+        {{< referencia nome="Carlos Alberto Ramos" cargo="Assistant Professor" inst="Department of Economics, University of Brasília (UnB)" titulo="PhD in Economics, Université Paris 13" vinculo="Advisor of my Economics thesis and co-advisor of my Production Engineering thesis. Supervisor of my teaching assistantship in Advanced Topics in Mathematical Economics and of the Participation Rate and Pandemic project." email="carlosal@unb.br" url="https://economia.unb.br/carlos-alberto-ramos/" >}}
+        {{< referencia nome="Michael Christian Lehmann" cargo="Associate Professor" inst="Department of Economics, University of Brasília (UnB)" titulo="PhD in Economics, Paris School of Economics" vinculo="Professor of the Public Sector Economics course (second semester of 2025)." email="clehmann@unb.br" url="https://economia.unb.br/michael-christian-lehmann/" >}}
+        {{< referencia nome="Alexandre Andrada" cargo="Professor" inst="Department of Economics, University of Brasília (UnB)" titulo="PhD in Economics, University of São Paulo (USP)" vinculo="Supervisor of my teaching assistantship in History of Economic Thought (first semester of 2026)." email="afsa@unb.br" url="https://economia.unb.br/alexandre-flavio-silva-andrada/" >}}
+        {{< referencia nome="Geovana Lorena Bertussi" cargo="Associate Professor" inst="Department of Economics, University of Brasília (UnB)" titulo="PhD in Economics, University of Brasília (UnB)" vinculo="Supervisor of my teaching assistantship in Macroeconomics 1 (2022)." email="geovanalorena@unb.br" url="https://economia.unb.br/geovana-lorena-bertussi/" >}}
+        {{< referencia nome="Lucas Conque Seco Ferreira" cargo="Professor" inst="Department of Mathematics, University of Brasília (UnB)" titulo="PhD in Mathematics, University of Campinas (Unicamp)" vinculo="Supervisor of my tutoring in Introduction to Linear Algebra (since April 2026)." email="lseco@unb.br" url="https://mat.unb.br/index.php/pessoas/docentes/41-lucas-c-seco-ferreira" >}}
+        {{< referencia nome="Lucas Ferreira Mation" cargo="General Coordinator of Data Science and Information Technology" inst="Institute for Applied Economic Research (Ipea); professor at the Brazilian Institute of Education, Development and Research (IDP)" titulo="Master's in Economics, PUC-Rio; PhD candidate, University of Chicago" vinculo="Supervisor at IpeaData-Lab (since May 2023) and of my teaching assistantship in Quantitative Methods in Economics at IDP (since 2024)." email="lucas.mation@ipea.gov.br" url="https://www.ipea.gov.br/portal/quem-e-quem-cat/13684-coordenador-ger-ciencia-dados-tecnologia-informacao" >}}
+        </div>
+    design:
+      columns: '1'
+  - block: markdown
     id: pesquisa
     content:
       title: Research
