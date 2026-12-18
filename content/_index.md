@@ -34,10 +34,10 @@ sections:
       text: |-
         ### Monografias
 
-        **Anatomia da Desigualdade Brasileira** (em andamento)<br>
+        **[Anatomia da Desigualdade Brasileira](https://drive.google.com/file/d/1YGQHnc4LP0HLxlt6n5ImcGKpWy603-7o/view?usp=sharing)** (em andamento)<br>
         Ciências Econômicas, UnB. Orientador: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).
 
-        **[Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais](https://drive.google.com/file/d/1yBNexPvGfmin0WvUttHPc2Rv_-n1xuOB/view?usp=sharing)**<br>
+        **[Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais](https://drive.google.com/file/d/16viWVtFydZfjrbKGjPscwg_BLQwLOOg5/view?usp=sharing)**<br>
         Engenharia de Produção, UnB. Orientador: Reinaldo Crispiniano Garcia; coorientador: Carlos Alberto Ramos.<br>
         Analisa o papel distributivo do Bolsa Família e de outras transferências com microdados da PNAD Contínua, decomposição do índice de Gini por fontes de renda, indicadores de focalização e modelos de dados em painel com efeitos fixos.
 
