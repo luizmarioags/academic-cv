@@ -150,11 +150,13 @@ sections:
 
         #### Trumpet Player
 
-        ##### EPs and singles
+        ##### Orquestra Camaleônica Calango Careta
 
-        ###### Funk Enredo <small>(single, 2025)</small>
+        ###### EPs and singles {.grupo}
 
-        Orquestra Camaleônica Calango Careta. Recorded in the second half of 2024 and released on March 3, 2025.<br>
+        <p class="obra">Funk Enredo <small>(single, 2025)</small></p>
+
+        Recorded in the second half of 2024 and released on March 3, 2025.<br>
         Composer: Lázaro Lerbach
 
         <div class="flex flex-wrap gap-3 mb-12">
@@ -163,9 +165,9 @@ sections:
         {{< button url="https://music.youtube.com/watch?v=0ephdvV4-xk" text="YouTube Music" icon="custom/youtubemusic" new_tab="true" style="outline" rounded="full" />}}
         </div>
 
-        ###### Tropidurus cerratensis <small>(EP, 2024)</small>
+        <p class="obra">Tropidurus cerratensis <small>(EP, 2024)</small></p>
 
-        Orquestra Camaleônica Calango Careta. Recorded in Brasília in the second half of 2023 and released on March 2, 2024.
+        Recorded in Brasília in the second half of 2023 and released on March 2, 2024.
 
         1. **O Contrato**<br>Composer: Carlos Eduardo Rodrigues Veloso
         2. **Magrela**<br>Composer: Carlos Eduardo Rodrigues Veloso
