@@ -89,6 +89,16 @@ sections:
 
         **[Novos Clássicos e Econometria](https://drive.google.com/file/d/1URqOpV_ZLO23SvgmKVQ6oqgEYGirZilJ/view?usp=sharing)** (1º semestre de 2026)<br>
         Nota da aula que ministrei como monitor da disciplina. Vai da origem da inferência estatística e da econometria (Galton, Frisch, Tinbergen, Haavelmo) à macroeconomia de Robert Lucas: expectativas racionais, Crítica de Lucas, séries temporais, cadeias de Markov, otimização dinâmica e modelos de ciclo real de negócios (RBC).
+
+        ### Tópicos Avançados em Economia Matemática
+
+        Notas produzidas como monitor do professor Carlos Alberto Ramos, UnB, com os fundamentos matemáticos da disciplina e aplicações à economia.
+
+        **[Equações Diferenciais Ordinárias](https://drive.google.com/file/d/1GuXtcdxzMkWg2Y2NYz5ox25_vhdeE7P9/view?usp=sharing)** (1º semestre de 2026)<br>
+        Classificação das EDOs, equações separáveis, equações lineares de primeira ordem (método do fator integrante) e transformada de Laplace. As aplicações em economia incluem o modelo de Solow, a dinâmica da dívida pública e o ajuste adaptativo das expectativas.
+
+        **[Álgebra Linear: determinantes, autovalores e autovetores](https://drive.google.com/file/d/1SkXprnVFtHUZNVDQkMk3Or7EHwHnsM0u/view?usp=sharing)** (1º semestre de 2026)<br>
+        Interpretação geométrica do determinante, autovalores e autovetores, polinômio característico, autoespaços e diagonalização, com exemplos resolvidos.
     design:
       columns: '1'
   - block: markdown
