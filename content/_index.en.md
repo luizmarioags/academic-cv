@@ -1,0 +1,124 @@
+---
+title: ''
+summary: ''
+date: 2026-12-18
+type: landing
+
+sections:
+  - block: resume-biography-3
+    content:
+      username: me
+      text: ''
+      headings:
+        about: About me
+        education: Education
+        interests: Interests
+    design:
+      background:
+        gradient_mesh:
+          enable: true
+      name:
+        size: md
+      avatar:
+        size: medium
+        shape: circle
+  - block: markdown
+    id: pesquisa
+    content:
+      title: Research
+      text: |-
+        ### Undergraduate theses
+
+        **[Anatomia da Desigualdade Brasileira](https://drive.google.com/file/d/1YGQHnc4LP0HLxlt6n5ImcGKpWy603-7o/view?usp=sharing)** [Anatomy of Brazilian Inequality] (2026)<br>
+        Economics, University of Brasília (UnB). Advisor: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).<br>
+        Investigates the structure of income inequality in Brazil between 2012 and 2025, separating the share linked to differences in mean income across racial groups from the dispersion within each group. It adapts the approach of Galor and Wainstock (2025) to microdata from PNAD Contínua, Brazil's continuous national household survey, using the decomposition of the Theil T and L indices. In 2025, about 93% of labor income inequality was within groups, even though the average earnings of Black and Brown individuals were 40.7% lower than those of White and Asian individuals.
+
+        **[Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais](https://drive.google.com/file/d/16viWVtFydZfjrbKGjPscwg_BLQwLOOg5/view?usp=sharing)** [Inequality, Targeting and the Distributive Power of Social Programs]<br>
+        Production Engineering, UnB. Advisor: Reinaldo Crispiniano Garcia; co-advisor: Carlos Alberto Ramos.<br>
+        Analyzes the distributive role of Bolsa Família and other transfers using PNAD Contínua microdata, the decomposition of the Gini index by income source, targeting indicators and panel data models with fixed effects.
+
+        ### Research project
+
+        **Participation Rate and the Pandemic** (since 2023)<br>
+        Participation in the Brazilian labor market based on PNAD Contínua, considering the pandemic and differences by gender, race, income and education. Advisor: Carlos Alberto Ramos.
+
+        ### Contributions to technical publications
+
+        **[Uma estimativa de empresas e postos de trabalho diretamente atingidos pelas enchentes do Rio Grande do Sul em 2024](https://repositorio.ipea.gov.br/server/api/core/bitstreams/4e88a6df-c51b-4618-9da3-1ea69f1b61ca/content)** [An estimate of firms and jobs directly affected by the 2024 floods in Rio Grande do Sul]<br>
+        CGDTI Technical Note No. 1, Ipea, 2024. Assisted with data review, as acknowledged in a footnote.
+
+        **[50 anos de microdados da Rais: coleta, tratamentos operacionais e estatísticos e recuperação das bases históricas (1976–1984)](https://repositorio.ipea.gov.br/server/api/core/bitstreams/31914d7e-5eff-4ab5-84da-73b46a8130ae/content)** [50 years of Rais microdata: collection, operational and statistical processing, and recovery of the historical databases (1976–1984)]<br>
+        Chapter 3, by Lucas Ferreira Mation, in *A trajetória do emprego no Brasil: 50 anos de estatísticas por meio da Rais*, Ipea, 2026. Assisted with data processing, as noted in the acknowledgments.
+    design:
+      columns: '1'
+  - block: collection
+    id: projetos
+    content:
+      title: Projects
+      filters:
+        folders:
+          - projects
+    design:
+      view: article-grid
+      columns: 2
+      show_date: false
+      show_read_time: false
+      show_read_more: false
+  - block: markdown
+    id: notas
+    content:
+      title: Lecture notes
+      text: |-
+        The notes are written in Portuguese.
+
+        ### Public Sector Economics
+
+        When, how and with which instruments the state should intervene in the economy. The notes cover welfare and market failures (public goods, externalities, asymmetric information), redistribution and poverty reduction, taxation, public choice, corruption and fiscal federalism. They also include the empirical methods used in policy evaluation, such as panel data, instrumental variables, difference-in-differences and regression discontinuity.
+
+        **[Course lecture notes](https://drive.google.com/file/d/1tNrunUBqReyOhzuiLsZuv3UB8Pk5bzc3/view?usp=sharing)** (second semester of 2025)<br>
+        Written as a student in Professor Michael Christian Lehmann's course, UnB.
+
+        ### History of Economic Thought
+
+        The evolution of economic thought from the Belle Époque to the early 1990s, with a focus on macroeconomics. The notes cover the marginal revolution, the classical model and Say's Law, the interwar crisis, Keynes and the neoclassical synthesis, Hayek and Friedman's monetarism, the new classicals and the new Keynesians.
+
+        **[Course lecture notes](https://drive.google.com/file/d/13woKqQaz0kltok07Ft1hUz-KPZPFUWq4/view?usp=sharing)** (second semester of 2025)<br>
+        Written as a student in Professor Alexandre Andrada's course, UnB.
+
+        **[New Classicals and Econometrics](https://drive.google.com/file/d/1URqOpV_ZLO23SvgmKVQ6oqgEYGirZilJ/view?usp=sharing)** (first semester of 2026)<br>
+        Notes for the class I taught as a teaching assistant for the course. They go from the origins of statistical inference and econometrics (Galton, Frisch, Tinbergen, Haavelmo) to Robert Lucas's macroeconomics: rational expectations, the Lucas Critique, time series, Markov chains, dynamic optimization and real business cycle (RBC) models.
+
+        ### Advanced Topics in Mathematical Economics
+
+        Notes written as a teaching assistant to Professor Carlos Alberto Ramos, UnB, covering the mathematical foundations of the course and applications to economics.
+
+        **[Ordinary Differential Equations](https://drive.google.com/file/d/1GuXtcdxzMkWg2Y2NYz5ox25_vhdeE7P9/view?usp=sharing)** (first semester of 2026)<br>
+        Classification of ODEs, separable equations, first-order linear equations (integrating factor method) and the Laplace transform. Applications in economics include the Solow model, public debt dynamics and the adaptive adjustment of expectations.
+
+        **[Linear Algebra: determinants, eigenvalues and eigenvectors](https://drive.google.com/file/d/1SkXprnVFtHUZNVDQkMk3Or7EHwHnsM0u/view?usp=sharing)** (first semester of 2026)<br>
+        Geometric interpretation of the determinant, eigenvalues and eigenvectors, the characteristic polynomial, eigenspaces and diagonalization, with worked examples.
+    design:
+      columns: '1'
+  - block: markdown
+    id: divulgacao
+    content:
+      title: Economics outreach
+      text: |-
+        - [Tudo em todo lugar ao mesmo tempo – Um retrato sobre a dualidade escolha-sacrifício](https://economiamainstream.com.br/artigo/tudo-no-mesmo-lugar-ao-mesmo-tempo-um-retrato-sobre-a-dualidade-escolha-sacrificio/) [Everything everywhere all at once: a portrait of the choice–sacrifice duality], Economia Mainstream
+        - [Por que a Democracia importa?](https://substack.com/home/post/p-162367369) [Why does democracy matter?], Econocrítica
+        - [Class on the fundamentals of Economics and Microeconomics](https://www.youtube.com/watch?v=-foRzjMJU7k&t=2s) (in Portuguese), [UnB Financial Market League](https://www.lmfunb.com/membros), 2021
+    design:
+      columns: '1'
+  - block: markdown
+    id: participacoes
+    content:
+      title: Appearances
+      text: |-
+        ### Media interviews
+
+        **[Trabalho, namoro e escola: pessoas autistas contam como lidam com desafios](https://www.correiobraziliense.com.br/cidades-df/2026/01/7307641-trabalho-namoro-e-escola-pessoas-autistas-contam-como-lidam-com-desafios.html)** [Work, dating and school: autistic people describe how they deal with challenges]<br>
+        Correio Braziliense, January 18, 2026. Story by Vitória Torres.<br>
+        Residents of Brazil's Federal District talk about work, education and relationships on the autism spectrum, alongside a specialist and public officials. In the story, I share my experience as a research assistant at Ipea and argue for workplace inclusion that goes beyond quotas.
+    design:
+      columns: '1'
+---

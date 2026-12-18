@@ -1,0 +1,22 @@
+main:
+  - name: Home
+    url: en/
+    weight: 10
+  - name: Research
+    url: en/#pesquisa
+    weight: 20
+  - name: Projects
+    url: en/#projetos
+    weight: 30
+  - name: Lecture notes
+    url: en/#notas
+    weight: 35
+  - name: Outreach
+    url: en/#divulgacao
+    weight: 40
+  - name: Appearances
+    url: en/#participacoes
+    weight: 45
+  - name: Experience
+    url: experience/
+    weight: 50

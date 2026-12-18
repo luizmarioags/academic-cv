@@ -1,0 +1,104 @@
+# English version of data/authors/me.yaml. Fields missing here fall back to the Portuguese file.
+schema: hugoblox/author/v1
+slug: me
+role: Research Assistant
+bio: |
+  I am a production engineer, an undergraduate student in Economics at the University of Brasília and a research assistant at IpeaData-Lab. I work with the integration of administrative records, microdata processing and public policy analysis.
+
+  My interests are Econometrics, Industrial Organization and Public Sector Economics, with applications to inequality, social protection and the labor market.
+
+affiliations:
+  - name: IpeaData-Lab, Ipea
+    url: https://www.ipea.gov.br/
+  - name: University of Brasília
+    url: https://www.unb.br/
+
+links:
+  - icon: at-symbol
+    url: mailto:luizmandradegomes@gmail.com
+    label: E-mail
+  - icon: brands/github
+    url: https://github.com/luizmarioags
+    label: GitHub
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/luiz-m%C3%A1rio-andrade-b277b5144
+    label: LinkedIn
+  - icon: academicons/lattes
+    url: http://lattes.cnpq.br/1929190302434160
+    label: Lattes CV
+
+interests:
+  - Econometrics
+  - Industrial Organization
+  - Public Sector Economics
+  - Inequality
+  - Social protection
+  - Labor market
+
+education:
+  - degree: Master's in Economics (incoming)
+    institution: Federal University of Pernambuco (PIMES)
+    year: Mar 2027 – Dec 2028 (expected)
+    start: 2027-03-01
+    end: 2028-12-31
+  - degree: Bachelor's in Economics (in completion)
+    institution: University of Brasília
+    year: Aug 2025 – Dec 2026 (expected)
+    start: 2025-08-01
+    end: 2026-12-31
+    summary: |
+      Admitted through a double-degree call after graduating in Production Engineering.
+
+      **Thesis:** [*Anatomia da Desigualdade Brasileira*](https://drive.google.com/file/d/1YGQHnc4LP0HLxlt6n5ImcGKpWy603-7o/view?usp=sharing) [Anatomy of Brazilian Inequality]. Advisor: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).
+  - degree: Bachelor's in Production Engineering
+    institution: University of Brasília
+    year: Aug 2017 – Aug 2025
+    start: 2017-08-01
+    end: 2025-08-31
+    summary: |
+      **Thesis:** [*Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais*](https://drive.google.com/file/d/16viWVtFydZfjrbKGjPscwg_BLQwLOOg5/view?usp=sharing) [Inequality, Targeting and the Distributive Power of Social Programs]. Advisor: Reinaldo Crispiniano Garcia; co-advisor: Carlos Alberto Ramos.
+
+experience:
+  - role: Tutor, Introduction to Linear Algebra
+    org: University of Brasília, Department of Mathematics
+    start: 2026-04-01
+    summary: |
+      Student support and assistance in preparing exercises, exams and lecture notes. Supervisor: [Lucas Conque Seco Ferreira](https://mat.unb.br/index.php/pessoas/docentes/41-lucas-c-seco-ferreira).
+  - role: Teaching Assistant, Quantitative Methods in Economics
+    org: IDP, Professional Master's in Economics
+    start: 2024-03-01
+    summary: |
+      Teaching support activities. Supervisor: [Lucas Ferreira Mation](https://www.ipea.gov.br/portal/quem-e-quem-cat/13684-coordenador-ger-ciencia-dados-tecnologia-informacao).
+  - role: Research Assistant (fellowship), IpeaData-Lab
+    org: Institute for Applied Economic Research (Ipea)
+    start: 2023-05-01
+    summary: |
+      - Integration, record linkage, cleaning and organization of economic, demographic and geographic data to support research and the monitoring and evaluation of public policies.
+      - Programming in R and Python; processing of microdata and administrative records, including PNAD Contínua, Cadastro Único and Rais.
+      - Web scraping and information extraction from documents using optical character recognition (OCR).
+
+      Supervisor: [Lucas Ferreira Mation](https://www.ipea.gov.br/portal/quem-e-quem-cat/13684-coordenador-ger-ciencia-dados-tecnologia-informacao).
+  - role: "Research project: Participation Rate and the Pandemic"
+    org: University of Brasília
+    start: 2023-02-01
+    summary: |
+      Analysis of participation in the Brazilian labor market based on PNAD Contínua, considering the pandemic and differences by gender, race, income and education. Advisor: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).
+  - role: Teaching Assistant, Operations Research for Engineering
+    org: University of Brasília, Production Engineering
+    start: 2022-10-01
+    end: 2023-02-28
+    summary: |
+      Review sessions on the graphical method and the simplex method. Supervisor: [Reinaldo Crispiniano Garcia](http://ft.unb.br/index.php?option=com_pessoas&view=pessoas&layout=perfil&id=134).
+
+skills:
+  - name: Programming and analysis
+    items:
+      - label: R (tidyverse, dplyr, ggplot2)
+      - label: Python (pandas, scikit-learn, matplotlib, seaborn)
+      - label: Data preparation, record linkage and analysis
+  - name: Tools
+    items:
+      - label: LaTeX
+      - label: Excel
+      - label: RStudio and Jupyter Notebook
+      - label: Windows and Linux

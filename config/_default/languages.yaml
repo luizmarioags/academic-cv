@@ -1,2 +1,12 @@
 pt:
   locale: pt-br
+  weight: 1
+en:
+  locale: en-us
+  weight: 2
+  params:
+    hugoblox:
+      identity:
+        description: "Academic page of Luiz Mario Andrade: research on inequality, social protection and the labor market."
+      locale:
+        date_format: "Jan 2, 2006"

@@ -14,3 +14,9 @@
   translation: Escuro
 - id: theme_auto
   translation: Automático
+- id: languages
+  translation: Idiomas
+- id: authors
+  translation: Autor
+- id: published_with
+  translation: Feito com {hugoblox}.

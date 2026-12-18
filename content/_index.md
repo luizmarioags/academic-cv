@@ -34,8 +34,9 @@ sections:
       text: |-
         ### Monografias
 
-        **[Anatomia da Desigualdade Brasileira](https://drive.google.com/file/d/1YGQHnc4LP0HLxlt6n5ImcGKpWy603-7o/view?usp=sharing)** (em andamento)<br>
-        Ciências Econômicas, UnB. Orientador: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).
+        **[Anatomia da Desigualdade Brasileira](https://drive.google.com/file/d/1YGQHnc4LP0HLxlt6n5ImcGKpWy603-7o/view?usp=sharing)** (2026)<br>
+        Ciências Econômicas, UnB. Orientador: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).<br>
+        Investiga a estrutura da desigualdade de renda no Brasil entre 2012 e 2025, separando a parcela ligada às diferenças de renda média entre grupos raciais da dispersão dentro de cada grupo. Adapta a abordagem de Galor e Wainstock (2025) aos microdados da PNAD Contínua, com a decomposição dos índices de Theil T e L. Em 2025, cerca de 93% da desigualdade da renda do trabalho estava dentro dos grupos, embora o rendimento médio dos negros (pretos e pardos) fosse 40,7% inferior ao dos brancos (brancos e amarelos).
 
         **[Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais](https://drive.google.com/file/d/16viWVtFydZfjrbKGjPscwg_BLQwLOOg5/view?usp=sharing)**<br>
         Engenharia de Produção, UnB. Orientador: Reinaldo Crispiniano Garcia; coorientador: Carlos Alberto Ramos.<br>
