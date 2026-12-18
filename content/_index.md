@@ -163,6 +163,32 @@ sections:
         {{< button url="https://www.deezer.com/album/551399852" text="Deezer" icon="custom/deezer" new_tab="true" style="outline" rounded="full" />}}
         {{< button url="https://music.youtube.com/playlist?list=OLAK5uy_m1G9cv0OQQ3_YsBoBLdpo-lzatb6Nh92E" text="YouTube Music" icon="custom/youtubemusic" new_tab="true" style="outline" rounded="full" />}}
         </div>
+
+        ##### Concertos
+
+        ###### Escola de Música de Brasília (EMB) {.grupo}
+
+        <p class="obra">Con Cierto Cubano <small>(Brasília, 23 de janeiro de 2026)</small></p>
+
+        Big Band do 47º CIVEBRA, Curso Internacional de Verão de Brasília.<br>
+        Regência: Joaquín Betancourt Jackman
+
+        **Repertório**
+
+        1. **A Puerto Padre**<br>Compositor: Emiliano Salvador
+        2. **Chan Chan**<br>Compositor: Compay Segundo (Francisco Repilado)
+        3. **O Que Será**<br>Compositor: Chico Buarque
+        4. **La Danza del Güije**<br>Compositor: Joaquín Betancourt Jackman
+        5. **Vereda Tropical**<br>Compositor: Gonzalo Curiel
+        6. **Ao Maestro Joaquín**<br>Compositor: Robson Pereira
+        7. **Mi Amor Fugaz**<br>Compositor: Benny Moré
+        8. **Claudia**<br>Compositor: Chucho Valdés
+        9. **Obsesión**<br>Compositor: Pedro Flores
+        10. **Guarachi Guaro**<br>Compositores: Chano Pozo e Dizzy Gillespie
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://www.youtube.com/watch?v=X4sN94wNQI4&t=1167s" text="Assistir no YouTube" icon="custom/youtube" new_tab="true" style="outline" rounded="full" />}}
+        </div>
     design:
       columns: '1'
 ---
