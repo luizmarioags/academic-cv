@@ -41,7 +41,8 @@ sections:
 
         **[Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais](https://drive.google.com/file/d/16viWVtFydZfjrbKGjPscwg_BLQwLOOg5/view?usp=sharing)**<br>
         Engenharia de Produção, UnB. Orientador: Reinaldo Crispiniano Garcia; coorientador: Carlos Alberto Ramos.<br>
-        Analisa o papel distributivo do Bolsa Família e de outras transferências com microdados da PNAD Contínua, decomposição do índice de Gini por fontes de renda, indicadores de focalização e modelos de dados em painel com efeitos fixos.
+        Analisa o papel distributivo do Bolsa Família e de outras transferências com microdados da PNAD Contínua, decomposição do índice de Gini por fontes de renda, indicadores de focalização e modelos de dados em painel com efeitos fixos.<br>
+        [{{< icon name="brands/github" >}}Códigos](https://github.com/luizmarioags/TCC_PNAD_Git)
 
         ### Projeto de pesquisa
 

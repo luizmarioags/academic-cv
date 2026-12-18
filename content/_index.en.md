@@ -36,7 +36,8 @@ sections:
 
         **[Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais](https://drive.google.com/file/d/16viWVtFydZfjrbKGjPscwg_BLQwLOOg5/view?usp=sharing)** [Inequality, Targeting and the Distributive Power of Social Programs]<br>
         Production Engineering, UnB. Advisor: Reinaldo Crispiniano Garcia; co-advisor: Carlos Alberto Ramos.<br>
-        Analyzes the distributive role of Bolsa Família and other transfers using PNAD Contínua microdata, the decomposition of the Gini index by income source, targeting indicators and panel data models with fixed effects.
+        Analyzes the distributive role of Bolsa Família and other transfers using PNAD Contínua microdata, the decomposition of the Gini index by income source, targeting indicators and panel data models with fixed effects.<br>
+        [{{< icon name="brands/github" >}}Code](https://github.com/luizmarioags/TCC_PNAD_Git)
 
         ### Research project
 
