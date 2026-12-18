@@ -48,8 +48,8 @@ sections:
 
         ### Contribuições a publicações técnicas
 
-        **[Uma estimativa da população atingida pelas enchentes do Rio Grande do Sul em 2024](https://doi.org/10.38116/ntcgdti2)**<br>
-        Nota Técnica CGDTI nº 2, Ipea, 2024. Auxílio à produção do estudo, sobre população atingida e vulnerabilidade socioeconômica.
+        **[Uma estimativa de empresas e postos de trabalho diretamente atingidos pelas enchentes do Rio Grande do Sul em 2024](https://repositorio.ipea.gov.br/server/api/core/bitstreams/4e88a6df-c51b-4618-9da3-1ea69f1b61ca/content)**<br>
+        Nota Técnica CGDTI nº 1, Ipea, 2024. Auxílio na revisão dos dados, registrado em nota de rodapé.
 
         **[50 anos de microdados da Rais: coleta, tratamentos operacionais e estatísticos e recuperação das bases históricas (1976–1984)](https://repositorio.ipea.gov.br/server/api/core/bitstreams/31914d7e-5eff-4ab5-84da-73b46a8130ae/content)**<br>
         Capítulo 3, de Lucas Ferreira Mation, no livro *A trajetória do emprego no Brasil: 50 anos de estatísticas por meio da Rais*, Ipea, 2026. Auxílio no processamento de dados, registrado nos agradecimentos.
