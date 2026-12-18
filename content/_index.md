@@ -136,7 +136,8 @@ sections:
 
         ##### EPs e Singles
 
-        **Funk Enredo** (single, 2025)<br>
+        ###### Funk Enredo <small>(single, 2025)</small>
+
         Orquestra Camaleônica Calango Careta. Gravado no 2º semestre de 2024 e lançado em 3 de março de 2025.<br>
         Compositor: Lázaro Lerbach
 
@@ -146,7 +147,8 @@ sections:
         {{< button url="https://music.youtube.com/watch?v=0ephdvV4-xk" text="YouTube Music" icon="custom/youtubemusic" new_tab="true" style="outline" rounded="full" />}}
         </div>
 
-        **Tropidurus cerratensis** (EP, 2024)<br>
+        ###### Tropidurus cerratensis <small>(EP, 2024)</small>
+
         Orquestra Camaleônica Calango Careta. Gravado em Brasília no 2º semestre de 2023 e lançado em 2 de março de 2024.
 
         1. **O Contrato**<br>Compositor: Carlos Eduardo Rodrigues Veloso
