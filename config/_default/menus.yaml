@@ -8,6 +8,9 @@ main:
   - name: Projetos
     url: /#projetos
     weight: 30
+  - name: Notas de aula
+    url: /#notas
+    weight: 35
   - name: Divulgação
     url: /#divulgacao
     weight: 40

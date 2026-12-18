@@ -17,10 +17,11 @@ sections:
     content:
       title: Outras atividades de ensino
       text: |-
+        - **História do Pensamento Econômico** (1º semestre de 2026), Departamento de Economia, UnB: monitoria da disciplina e aula ministrada sobre os novos clássicos ([nota de aula](https://drive.google.com/file/d/1URqOpV_ZLO23SvgmKVQ6oqgEYGirZilJ/view?usp=sharing)). Orientação: Alexandre Andrada.
         - **Macroeconomia 1** (2022), Departamento de Economia, UnB: apoio ao ensino de política fiscal e monetária. Orientação: [Geovana Bertussi](http://ppgeco.unb.br/corpo-docente/geovanabertussi/).
         - **Evolução das Ideias Econômicas e Sociais** (2021), Departamento de Economia, UnB: apoio às atividades da disciplina. Orientação: [Andrea Cabello](https://ppgeco.unb.br/corpo-docente/andreacabello/).
         - Monitorias e tutorias em Cálculo.
-        - Elaboração de apostilas de Economia do Setor Público e História do Pensamento Econômico.
+        - Elaboração de [notas de aula](../#notas) de Economia do Setor Público e História do Pensamento Econômico.
     design:
       columns: '1'
   - block: resume-skills

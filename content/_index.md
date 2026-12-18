@@ -69,6 +69,29 @@ sections:
       show_read_time: false
       show_read_more: false
   - block: markdown
+    id: notas
+    content:
+      title: Notas de aula
+      text: |-
+        ### Economia do Setor Público
+
+        Quando, como e com quais instrumentos o Estado deve intervir na economia. As notas cobrem bem-estar e falhas de mercado (bens públicos, externalidades, assimetria de informação), redistribuição e combate à pobreza, tributação, escolha pública, corrupção e federalismo fiscal. Incluem também os métodos empíricos usados na avaliação de políticas, como painel, variáveis instrumentais, diferenças em diferenças e regressão em descontinuidade.
+
+        **[Notas de aula da disciplina](https://drive.google.com/file/d/1tNrunUBqReyOhzuiLsZuv3UB8Pk5bzc3/view?usp=sharing)** (2º semestre de 2025)<br>
+        Produzidas como aluno da disciplina do professor Michael Christian Lehmann, UnB.
+
+        ### História do Pensamento Econômico
+
+        A evolução do pensamento econômico da Belle Époque ao início dos anos 1990, com foco em macroeconomia. As notas passam pela revolução marginalista, o modelo clássico e a Lei de Say, a crise do entreguerras, Keynes e a síntese neoclássica, Hayek e o monetarismo de Friedman, os novos clássicos e os novos keynesianos.
+
+        **[Notas de aula da disciplina](https://drive.google.com/file/d/13woKqQaz0kltok07Ft1hUz-KPZPFUWq4/view?usp=sharing)** (2º semestre de 2025)<br>
+        Produzidas como aluno da disciplina do professor Alexandre Andrada, UnB.
+
+        **[Novos Clássicos e Econometria](https://drive.google.com/file/d/1URqOpV_ZLO23SvgmKVQ6oqgEYGirZilJ/view?usp=sharing)** (1º semestre de 2026)<br>
+        Nota da aula que ministrei como monitor da disciplina. Vai da origem da inferência estatística e da econometria (Galton, Frisch, Tinbergen, Haavelmo) à macroeconomia de Robert Lucas: expectativas racionais, Crítica de Lucas, séries temporais, cadeias de Markov, otimização dinâmica e modelos de ciclo real de negócios (RBC).
+    design:
+      columns: '1'
+  - block: markdown
     id: divulgacao
     content:
       title: Divulgação em Economia
