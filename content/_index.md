@@ -125,4 +125,30 @@ sections:
         Moradores do Distrito Federal falam sobre trabalho, educação e relacionamentos no espectro autista, ao lado de especialista e representantes do poder público. Na reportagem, conto minha experiência como assistente de pesquisa no Ipea e defendo uma inclusão profissional que vá além das cotas.
     design:
       columns: '1'
+  - block: markdown
+    id: producoes
+    content:
+      title: Outras Produções
+      text: |-
+        ### Produção Artística
+
+        #### EPs e Singles
+
+        **Tropidurus cerratensis** (EP, 2024)<br>
+        Orquestra Camaleônica Calango Careta. Gravado em Brasília no 2º semestre de 2023 e lançado em 2 de março de 2024. Participo no trompete.
+
+        1. **O Contrato**<br>Compositor: Carlos Eduardo Rodrigues Veloso
+        2. **Magrela**<br>Compositor: Carlos Eduardo Rodrigues Veloso
+        3. **Fissura**<br>Compositor: Bruno de Amorim Maciel
+        4. **Pizzarolla**<br>Compositor: Carlos Eduardo Rodrigues Veloso
+        5. **Receita Bem Gostosa (Nham Nham)**<br>Compositor: Igor da Costa Arsky
+        6. **Samba Pisado**<br>Compositores: Carlos Eduardo Rodrigues Veloso e Renê Cosac
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://open.spotify.com/album/6NFIrJlmOT81B2TOm2e2Yc" text="Spotify" icon="custom/spotify" new_tab="true" style="outline" rounded="full" />}}
+        {{< button url="https://www.deezer.com/album/551399852" text="Deezer" icon="custom/deezer" new_tab="true" style="outline" rounded="full" />}}
+        {{< button url="https://music.youtube.com/playlist?list=OLAK5uy_m1G9cv0OQQ3_YsBoBLdpo-lzatb6Nh92E" text="YouTube Music" icon="custom/youtubemusic" new_tab="true" style="outline" rounded="full" />}}
+        </div>
+    design:
+      columns: '1'
 ---

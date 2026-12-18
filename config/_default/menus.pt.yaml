@@ -17,6 +17,9 @@ main:
   - name: Participações
     url: /#participacoes
     weight: 45
+  - name: Outras Produções
+    url: /#producoes
+    weight: 47
   - name: Experiência
     url: experiencia/
     weight: 50

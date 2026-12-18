@@ -17,6 +17,9 @@ main:
   - name: Appearances
     url: en/#participacoes
     weight: 45
+  - name: Other works
+    url: en/#producoes
+    weight: 47
   - name: Experience
     url: experience/
     weight: 50

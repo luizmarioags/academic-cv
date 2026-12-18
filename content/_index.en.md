@@ -126,4 +126,30 @@ sections:
         Residents of Brazil's Federal District talk about work, education and relationships on the autism spectrum, alongside a specialist and public officials. In the story, I share my experience as a research assistant at Ipea and argue for workplace inclusion that goes beyond quotas.
     design:
       columns: '1'
+  - block: markdown
+    id: producoes
+    content:
+      title: Other works
+      text: |-
+        ### Artistic work
+
+        #### EPs and singles
+
+        **Tropidurus cerratensis** (EP, 2024)<br>
+        Orquestra Camaleônica Calango Careta. Recorded in Brasília in the second half of 2023 and released on March 2, 2024. I play the trumpet.
+
+        1. **O Contrato**<br>Composer: Carlos Eduardo Rodrigues Veloso
+        2. **Magrela**<br>Composer: Carlos Eduardo Rodrigues Veloso
+        3. **Fissura**<br>Composer: Bruno de Amorim Maciel
+        4. **Pizzarolla**<br>Composer: Carlos Eduardo Rodrigues Veloso
+        5. **Receita Bem Gostosa (Nham Nham)**<br>Composer: Igor da Costa Arsky
+        6. **Samba Pisado**<br>Composers: Carlos Eduardo Rodrigues Veloso and Renê Cosac
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://open.spotify.com/album/6NFIrJlmOT81B2TOm2e2Yc" text="Spotify" icon="custom/spotify" new_tab="true" style="outline" rounded="full" />}}
+        {{< button url="https://www.deezer.com/album/551399852" text="Deezer" icon="custom/deezer" new_tab="true" style="outline" rounded="full" />}}
+        {{< button url="https://music.youtube.com/playlist?list=OLAK5uy_m1G9cv0OQQ3_YsBoBLdpo-lzatb6Nh92E" text="YouTube Music" icon="custom/youtubemusic" new_tab="true" style="outline" rounded="full" />}}
+        </div>
+    design:
+      columns: '1'
 ---

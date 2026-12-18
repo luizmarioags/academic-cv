@@ -3,7 +3,8 @@
 {{- $on := eq $page.Language.Lang "en" -}}
 {{- with index $page.Translations 0 -}}
 <style>
-  @media (min-width:1024px) and (max-width:1200px){#nav-menu{margin-inline:auto;column-gap:0}#nav-menu .nav-link{font-size:.8rem;padding-inline:.3rem}}
+  @media (min-width:1024px) and (max-width:1699px){.navbar{flex-wrap:nowrap}#nav-menu{margin-inline:auto}#nav-menu>li{margin-inline:0}#nav-menu .nav-link{font-size:clamp(.7rem,1.12vw,1rem);padding-inline:.45vw;white-space:nowrap}.navbar-brand{white-space:nowrap}}
+  @media (min-width:1440px) and (max-width:1699px){#nav-menu .nav-link{padding-inline:.7vw}}
   .lang-switch{display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:600;line-height:1;text-decoration:none;white-space:nowrap;color:inherit}
   .lang-switch [data-l]{opacity:.5}
   .lang-switch [data-l].on{opacity:1}
