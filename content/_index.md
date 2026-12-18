@@ -112,10 +112,12 @@ sections:
     design:
       columns: '1'
   - block: markdown
-    id: entrevistas
+    id: participacoes
     content:
-      title: Participações e entrevistas
+      title: Participações
       text: |-
+        ### Entrevistas na Mídia
+
         **[Trabalho, namoro e escola: pessoas autistas contam como lidam com desafios](https://www.correiobraziliense.com.br/cidades-df/2026/01/7307641-trabalho-namoro-e-escola-pessoas-autistas-contam-como-lidam-com-desafios.html)**<br>
         Correio Braziliense, 18 de janeiro de 2026. Reportagem de Vitória Torres.<br>
         Moradores do Distrito Federal falam sobre trabalho, educação e relacionamentos no espectro autista, ao lado de especialista e representantes do poder público. Na reportagem, conto minha experiência como assistente de pesquisa no Ipea e defendo uma inclusão profissional que vá além das cotas.

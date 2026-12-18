@@ -14,8 +14,8 @@ main:
   - name: Divulgação
     url: /#divulgacao
     weight: 40
-  - name: Entrevistas
-    url: /#entrevistas
+  - name: Participações
+    url: /#participacoes
     weight: 45
   - name: Experiência
     url: experiencia/
