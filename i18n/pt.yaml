@@ -1,0 +1,16 @@
+- id: present
+  translation: atual
+- id: experience
+  translation: Experiência
+- id: home
+  translation: Início
+- id: close
+  translation: Fechar
+- id: theme_selector
+  translation: Aparência
+- id: theme_light
+  translation: Claro
+- id: theme_dark
+  translation: Escuro
+- id: theme_auto
+  translation: Automático

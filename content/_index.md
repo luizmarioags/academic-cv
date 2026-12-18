@@ -1,127 +1,81 @@
 ---
-# Leave the homepage title empty to use the site title
 title: ''
 summary: ''
-date: 2022-10-24
+date: 2026-12-18
 type: landing
 
 sections:
   - block: resume-biography-3
     content:
-      # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: ''
-      # Show a call-to-action button under your biography? (optional)
-      button:
-        text: Download CV
-        url: uploads/resume.pdf
+      # Para exibir o botão do currículo, envie o PDF para static/uploads/cv.pdf
+      # e remova o "#" das três linhas abaixo.
+      # button:
+      #   text: Baixar CV
+      #   url: uploads/cv.pdf
       headings:
-        about: ''
-        education: ''
-        interests: ''
+        about: Sobre mim
+        education: Formação acadêmica
+        interests: Interesses
     design:
-      # Use the new Gradient Mesh which automatically adapts to the selected theme colors
       background:
         gradient_mesh:
           enable: true
-
-      # Name heading sizing to accommodate long or short names
       name:
-        size: md # Options: xs, sm, md, lg (default), xl
-
-      # Avatar customization
+        size: md
       avatar:
-        size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
-        shape: circle # Options: circle (default), square, rounded
+        size: medium
+        shape: circle
   - block: markdown
+    id: pesquisa
     content:
-      title: '📚 My Research'
-      subtitle: ''
+      title: Pesquisa
       text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
+        ### Monografias
 
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
+        **Anatomia da Desigualdade Brasileira** (em andamento)<br>
+        Ciências Econômicas, UnB. Orientador: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).
 
-        Please reach out to collaborate 😃
+        **[Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais](https://drive.google.com/file/d/1yBNexPvGfmin0WvUttHPc2Rv_-n1xuOB/view?usp=sharing)**<br>
+        Engenharia de Produção, UnB. Orientador: Reinaldo Crispiniano Garcia; coorientador: Carlos Alberto Ramos.<br>
+        Analisa o papel distributivo do Bolsa Família e de outras transferências com microdados da PNAD Contínua, decomposição do índice de Gini por fontes de renda, indicadores de focalização e modelos de dados em painel com efeitos fixos.
+
+        ### Projeto de pesquisa
+
+        **Taxa de Participação e Pandemia** (desde 2023)<br>
+        Participação no mercado de trabalho brasileiro a partir da PNAD Contínua, considerando a pandemia e diferenças por gênero, raça, renda e escolaridade. Orientação: Carlos Alberto Ramos.
+
+        ### Contribuições a publicações técnicas
+
+        **[Uma estimativa da população atingida pelas enchentes do Rio Grande do Sul em 2024](https://doi.org/10.38116/ntcgdti2)**<br>
+        Nota Técnica CGDTI nº 2, Ipea, 2024. Auxílio à produção do estudo, sobre população atingida e vulnerabilidade socioeconômica.
+
+        **50 anos de microdados da Rais: coleta, tratamentos operacionais e estatísticos e recuperação das bases históricas (1976–1984)**<br>
+        Capítulo 3, de Lucas Ferreira Mation, no livro *A trajetória do emprego no Brasil: 50 anos de estatísticas por meio da Rais*, Ipea, 2026. Auxílio no processamento de dados, registrado nos agradecimentos.
     design:
       columns: '1'
   - block: collection
-    id: papers
+    id: projetos
     content:
-      title: Featured Publications
+      title: Projetos
       filters:
         folders:
-          - publications
-        featured_only: true
+          - projects
     design:
       view: article-grid
       columns: 2
-  - block: collection
+      show_date: false
+      show_read_time: false
+      show_read_more: false
+  - block: markdown
+    id: divulgacao
     content:
-      title: Recent Publications
-      text: ''
-      filters:
-        folders:
-          - publications
-        exclude_featured: false
-    design:
-      view: citation
-  - block: collection
-    id: talks
-    content:
-      title: Recent & Upcoming Talks
-      filters:
-        folders:
-          - events
-    design:
-      view: card
-  - block: collection
-    id: news
-    content:
-      title: Recent News
-      subtitle: ''
-      text: ''
-      # Page type to display. E.g. post, talk, publication...
-      page_type: blog
-      # Choose how many pages you would like to display (0 = all pages)
-      count: 10
-      # Filter on criteria
-      filters:
-        author: ''
-        category: ''
-        tag: ''
-        exclude_featured: false
-        exclude_future: false
-        exclude_past: false
-        publication_type: ''
-      # Choose how many pages you would like to offset by
-      offset: 0
-      # Page order: descending (desc) or ascending (asc) date.
-      order: desc
-    design:
-      # Choose a layout view
-      view: card
-      # Reduce spacing
-      spacing:
-        padding: [0, 0, 0, 0]
-  - block: cta-card
-    demo: true # Only display this section in the HugoBlox Kit demo site
-    content:
-      title: 👉 Build your own academic website like this
+      title: Divulgação em Economia
       text: |-
-        This site is generated by HugoBlox Kit - the FREE, Hugo-based open source website builder trusted by 250,000+ academics like you.
-
-        <a class="github-button" href="https://github.com/HugoBlox/kit" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star HugoBlox/kit on GitHub">Star</a>
-
-        Easily build anything with blocks - no-code required!
-
-        From landing pages, second brains, and courses to academic resumés, conferences, and tech blogs.
-      button:
-        text: Get Started
-        url: https://hugoblox.com/templates/
+        - [Tudo em todo lugar ao mesmo tempo – Um retrato sobre a dualidade escolha-sacrifício](https://economiamainstream.com.br/artigo/tudo-no-mesmo-lugar-ao-mesmo-tempo-um-retrato-sobre-a-dualidade-escolha-sacrificio/), Economia Mainstream
+        - [Por que a Democracia importa?](https://substack.com/home/post/p-162367369), Econocrítica
+        - [Aula de fundamentos de Economia e Microeconomia](https://www.youtube.com/watch?v=-foRzjMJU7k&t=2s), [Liga de Mercado Financeiro da UnB](https://www.lmfunb.com/membros), 2021
     design:
-      card:
-        # Card background color (CSS class)
-        css_class: 'bg-gradient-to-br from-primary-500 via-primary-600 to-secondary-600 text-white shadow-2xl'
-        css_style: ''
+      columns: '1'
 ---

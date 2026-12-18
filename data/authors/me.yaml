@@ -2,115 +2,108 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
-  alternate: ''  # Example: 王伟
-  pronunciation: ''  # Example: Wáng Wěi
-  pronouns: he/him
-postnominals:
-  - PhD
-  - MIEEE
-status:
-  icon: "☕️"
-role: Senior AI Research Scientist
+  display: Luiz Mario Andrade
+  given: Luiz Mario
+  family: Andrade Gomes da Silva
+role: Assistente de pesquisa
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  Sou engenheiro de produção, graduando em Ciências Econômicas na Universidade de Brasília e assistente de pesquisa no IpeaData-Lab. Trabalho com integração de registros administrativos, processamento de microdados e análise de políticas públicas.
+
+  Meus interesses são Econometria, Organização Industrial e Economia do Setor Público, com aplicações a desigualdade, proteção social e mercado de trabalho.
 
 affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: IpeaData-Lab, Ipea
+    url: https://www.ipea.gov.br/
+  - name: Universidade de Brasília
+    url: https://www.unb.br/
 
 links:
   - icon: at-symbol
-    url: mailto:alex.johnson@example.com
-    label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/example
+    url: mailto:luizmandradegomes@gmail.com
+    label: E-mail
   - icon: brands/github
-    url: https://github.com/example
+    url: https://github.com/luizmarioags
+    label: GitHub
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
-  - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
-  - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://www.linkedin.com/in/luiz-m%C3%A1rio-andrade-b277b5144
+    label: LinkedIn
+  - icon: academicons/lattes
+    url: http://lattes.cnpq.br/1929190302434160
+    label: Currículo Lattes
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Econometria
+  - Organização Industrial
+  - Economia do Setor Público
+  - Desigualdade
+  - Proteção social
+  - Mercado de trabalho
 
 education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
+  - degree: Mestrado em Economia (a iniciar)
+    institution: Universidade Federal de Pernambuco (PIMES)
+    year: mar. 2027 – dez. 2028 (previsto)
+    start: 2027-03-01
+    end: 2028-12-31
+  - degree: Graduação em Ciências Econômicas (em conclusão)
+    institution: Universidade de Brasília
+    year: ago. 2025 – dez. 2026 (previsto)
+    start: 2025-08-01
+    end: 2026-12-31
     summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+      Ingresso por edital de dupla diplomação, após a formação em Engenharia de Produção.
+
+      **Monografia:** *Anatomia da Desigualdade Brasileira*. Orientador: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).
+  - degree: Bacharelado em Engenharia de Produção
+    institution: Universidade de Brasília
+    year: ago. 2017 – ago. 2025
+    start: 2017-08-01
+    end: 2025-08-31
+    summary: |
+      **Monografia:** [*Dinheiro na Mão é Vendaval? Desigualdade, Focalização e o Poder Distributivo dos Programas Sociais*](https://drive.google.com/file/d/1yBNexPvGfmin0WvUttHPc2Rv_-n1xuOB/view?usp=sharing). Orientador: Reinaldo Crispiniano Garcia; coorientador: Carlos Alberto Ramos.
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+  - role: Tutoria em Introdução à Álgebra Linear
+    org: Universidade de Brasília, Departamento de Matemática
+    start: 2026-04-01
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      Acompanhamento de estudantes e apoio à elaboração de exercícios, provas e notas de aula. Orientação: [Lucas Conque Seco Ferreira](https://mat.unb.br/index.php/pessoas/docentes/41-lucas-c-seco-ferreira).
+  - role: Monitoria em Métodos Quantitativos em Economia
+    org: IDP, Mestrado Profissional em Economia
+    start: 2024-03-01
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      Atividades de apoio ao ensino. Orientação: [Lucas Ferreira Mation](https://www.ipea.gov.br/portal/quem-e-quem-cat/13684-coordenador-ger-ciencia-dados-tecnologia-informacao).
+  - role: Assistente de pesquisa (bolsista), IpeaData-Lab
+    org: Instituto de Pesquisa Econômica Aplicada (Ipea)
+    start: 2023-05-01
+    summary: |
+      - Integração, pareamento, limpeza e organização de dados econômicos, demográficos e geográficos para apoiar pesquisas, monitoramento e avaliação de políticas públicas.
+      - Programação em R e Python; processamento de microdados e registros administrativos, incluindo PNAD Contínua, Cadastro Único e Rais.
+      - Raspagem de dados e extração de informações de documentos por reconhecimento óptico de caracteres (OCR).
 
+      Supervisão: [Lucas Ferreira Mation](https://www.ipea.gov.br/portal/quem-e-quem-cat/13684-coordenador-ger-ciencia-dados-tecnologia-informacao).
+  - role: "Projeto de pesquisa: Taxa de Participação e Pandemia"
+    org: Universidade de Brasília
+    start: 2023-02-01
+    summary: |
+      Análise da participação no mercado de trabalho brasileiro a partir da PNAD Contínua, considerando a pandemia e diferenças por gênero, raça, renda e escolaridade. Orientação: [Carlos Alberto Ramos](https://carlosalberto.pro.br/novo/).
+  - role: Monitoria em Pesquisa Operacional para Engenharia
+    org: Universidade de Brasília, Engenharia de Produção
+    start: 2022-10-01
+    end: 2023-02-28
+    summary: |
+      Revisões sobre método gráfico e método simplex. Orientação: [Reinaldo Crispiniano Garcia](http://ft.unb.br/index.php?option=com_pessoas&view=pessoas&layout=perfil&id=134).
+
+# `level` (1 a 5) é opcional e desenha uma barra; foi omitido porque o CV não traz notas.
 skills:
-  - name: Technical Skills
+  - name: Programação e análise
     items:
-      - label: Python
-        level: 5
-      - label: Machine Learning
-        level: 5
-      - label: Cloud Computing
-        level: 4
-  - name: Research & Communication
+      - label: R (tidyverse, dplyr, ggplot2)
+      - label: Python (pandas, scikit-learn, matplotlib, seaborn)
+      - label: Preparação, pareamento e análise de bases de dados
+  - name: Ferramentas
     items:
-      - label: Academic Writing
-        level: 5
-      - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
-        level: 4
-
-languages:
-  - name: English
-    level: 5
-    label: Native
-  - name: Spanish
-    level: 4
-    label: Fluent
-
-awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
-    icon: hero/trophy
+      - label: LaTeX
+      - label: Excel
+      - label: RStudio e Jupyter Notebook
+      - label: Windows e Linux
