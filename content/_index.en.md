@@ -9,6 +9,9 @@ sections:
     content:
       username: me
       text: ''
+      button:
+        text: Download CV
+        url: 'https://drive.google.com/uc?export=download&id=1_ZsqaLtV1eVZl_6SFsFID5JfP6UuzgNo'
       headings:
         about: About me
         education: Education

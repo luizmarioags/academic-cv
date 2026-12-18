@@ -9,11 +9,10 @@ sections:
     content:
       username: me
       text: ''
-      # Para exibir o botão do currículo, envie o PDF para static/uploads/cv.pdf
-      # e remova o "#" das três linhas abaixo.
-      # button:
-      #   text: Baixar CV
-      #   url: uploads/cv.pdf
+      # Botão de download do currículo (arquivo no Google Drive).
+      button:
+        text: Baixar CV
+        url: 'https://drive.google.com/uc?export=download&id=1_ZsqaLtV1eVZl_6SFsFID5JfP6UuzgNo'
       headings:
         about: Sobre mim
         education: Formação acadêmica
