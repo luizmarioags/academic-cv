@@ -189,6 +189,92 @@ sections:
         <div class="flex flex-wrap gap-3">
         {{< button url="https://www.youtube.com/watch?v=X4sN94wNQI4&t=1167s" text="Assistir no YouTube" icon="custom/youtube" new_tab="true" style="outline" rounded="full" />}}
         </div>
+
+        <p class="conjunto">Big Band da EMB</p>
+
+        Trompete 3 e Trompete 4.<br>
+        Regência: Adriana Braga
+
+        <p class="obra">Concerto das Big Bands e Super Band da EMB <small>(14 de abril de 2026)</small></p>
+
+        **Repertório**
+
+        1. **Easy to Love**<br>Compositor: Cole Porter<br>Arranjo: Sammy Nestico
+        2. **All the Things You Are**<br>Compositores: Jerome Kern e Oscar Hammerstein II<br>Arranjo: Adriana Braga
+        3. **Contessa**<br>Composição e arranjo: Lennie Niehaus
+        4. **Sir Duke**<br>Compositor: Stevie Wonder<br>Arranjo: Michael Philip Mossman
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://www.youtube.com/watch?v=T7wwnV_l-co" text="Assistir no YouTube" icon="custom/youtube" new_tab="true" style="outline" rounded="full" />}}
+        {{< button url="https://drive.google.com/file/d/1XBgnIZ0wzqyHsHDKT7aq6cymCYfAC6aV/view" text="Programa (PDF)" icon="hero/document-text" new_tab="true" style="outline" rounded="full" />}}
+        </div>
+
+        <p class="obra">Concerto das Big Bands e Super Band da EMB <small>(19 de maio de 2026)</small></p>
+
+        **Repertório**
+
+        1. **Sir Duke**<br>Compositor: Stevie Wonder<br>Arranjo: Michael Philip Mossman
+        2. **Contessa**<br>Composição e arranjo: Lennie Niehaus
+        3. **Easy to Love**<br>Compositor: Cole Porter<br>Arranjo: Sammy Nestico
+        4. **Earth, Wind and Fire Dance Mix**<br>Medley de Boogie Wonderland (Allee Willis e Jon Lind), Let's Groove (Maurice White e Wayne Vaughn) e Sing a Song (Maurice White e Al McKay)<br>Arranjo: Paul Murtha
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://drive.google.com/file/d/15rknl224RSWcC67XCpz0oPlt06TqDA8B/view" text="Programa (PDF)" icon="hero/document-text" new_tab="true" style="outline" rounded="full" />}}
+        </div>
+
+        <p class="obra">Concerto das Big Bands e Super Band da EMB <small>(25 de junho de 2026)</small></p>
+
+        **Repertório**
+
+        1. **Earth, Wind and Fire Dance Mix**<br>Medley de Boogie Wonderland (Allee Willis e Jon Lind), Let's Groove (Maurice White e Wayne Vaughn) e Sing a Song (Maurice White e Al McKay)<br>Arranjo: Paul Murtha
+        2. **All the Things You Are**<br>Compositores: Jerome Kern e Oscar Hammerstein II<br>Arranjo: Adriana Braga
+        3. **A Gentle Touch**<br>Composição e arranjo: Paul Clark
+        4. **Contessa**<br>Composição e arranjo: Lennie Niehaus
+        5. **Sir Duke**<br>Compositor: Stevie Wonder<br>Arranjo: Michael Philip Mossman
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://drive.google.com/file/d/1s_onDnayjBoEgbJLOHYKShmqAhSvv5Zt/view" text="Programa (PDF)" icon="hero/document-text" new_tab="true" style="outline" rounded="full" />}}
+        </div>
+
+        <p class="obra">Concerto das Big Bands e Super Band da EMB <small>(22 de setembro de 2026)</small></p>
+
+        **Repertório**
+
+        1. **Contessa**<br>Composição e arranjo: Lennie Niehaus
+        2. **A Gentle Touch**<br>Composição e arranjo: Paul Clark
+        3. **Sweet Georgia Brown**<br>Compositores: Ben Bernie, Maceo Pinkard e Kenneth Casey<br>Arranjo: Sammy Nestico
+        4. **Earth, Wind and Fire Dance Mix**<br>Medley de Boogie Wonderland (Allee Willis e Jon Lind), Let's Groove (Maurice White e Wayne Vaughn) e Sing a Song (Maurice White e Al McKay)<br>Arranjo: Paul Murtha
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://drive.google.com/file/d/1RSqwe_q8RswlfrlxS-DWCSvYXAiiBh2p/view" text="Programa (PDF)" icon="hero/document-text" new_tab="true" style="outline" rounded="full" />}}
+        </div>
+
+        <p class="obra">Concerto em Homenagem a Malu Matos <small>(27 de outubro de 2026)</small></p>
+
+        **Repertório**
+
+        1. **Earth, Wind and Fire Dance Mix**<br>Medley de Boogie Wonderland (Allee Willis e Jon Lind), Let's Groove (Maurice White e Wayne Vaughn) e Sing a Song (Maurice White e Al McKay)<br>Arranjo: Paul Murtha
+        2. **Sweet Georgia Brown**<br>Compositores: Ben Bernie, Maceo Pinkard e Kenneth Casey<br>Arranjo: Sammy Nestico
+        3. **Cantaloupe Island** (como solista)<br>Compositor: Herbie Hancock<br>Arranjo: Mike Kamuf
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://www.youtube.com/watch?v=RxiJz0ETazU&t=5094s" text="Assistir no YouTube" icon="custom/youtube" new_tab="true" style="outline" rounded="full" />}}
+        {{< button url="https://drive.google.com/file/d/18yyBs3BM8myfc4aqNN94JR8G3Vhwj7Uc/view" text="Programa (PDF)" icon="hero/document-text" new_tab="true" style="outline" rounded="full" />}}
+        </div>
+
+        <p class="obra">Apresentação das Big Bands e da Super Band da EMB <small>(1º de dezembro de 2026)</small></p>
+
+        **Repertório**
+
+        1. **Cantaloupe Island** (como solista)<br>Compositor: Herbie Hancock<br>Arranjo: Mike Kamuf
+        2. **A Gentle Touch**<br>Composição e arranjo: Paul Clark
+        3. **Sweet Georgia Brown**<br>Compositores: Ben Bernie, Maceo Pinkard e Kenneth Casey<br>Arranjo: Sammy Nestico
+        4. **Earth, Wind and Fire Dance Mix**<br>Medley de Boogie Wonderland (Allee Willis e Jon Lind), Let's Groove (Maurice White e Wayne Vaughn) e Sing a Song (Maurice White e Al McKay)<br>Arranjo: Paul Murtha
+        5. **A Big Band Christmas II**<br>Medley de Here Comes Santa Claus (Gene Autry e Oakley Haldeman), Santa Claus Is Coming to Town (J. Fred Coots e Haven Gillespie), Have Yourself a Merry Little Christmas (Hugh Martin e Ralph Blane) e Auld Lang Syne (tradicional escocesa)<br>Arranjo: Carl Strommen
+
+        <div class="flex flex-wrap gap-3">
+        {{< button url="https://drive.google.com/file/d/1AIfNAgp2jwqoMbYSeGmAfNYQLH4hbjRX/view" text="Programa (PDF)" icon="hero/document-text" new_tab="true" style="outline" rounded="full" />}}
+        </div>
     design:
       columns: '1'
 ---
