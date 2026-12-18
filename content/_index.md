@@ -136,6 +136,16 @@ sections:
 
         ##### EPs e Singles
 
+        **Funk Enredo** (single, 2025)<br>
+        Orquestra Camaleônica Calango Careta. Gravado no 2º semestre de 2024 e lançado em 3 de março de 2025.<br>
+        Compositor: Lázaro Lerbach
+
+        <div class="flex flex-wrap gap-3 mb-12">
+        {{< button url="https://open.spotify.com/album/5lO18qD8dsBsbJ5Zpaxq2s" text="Spotify" icon="custom/spotify" new_tab="true" style="outline" rounded="full" />}}
+        {{< button url="https://www.deezer.com/album/727098371" text="Deezer" icon="custom/deezer" new_tab="true" style="outline" rounded="full" />}}
+        {{< button url="https://music.youtube.com/watch?v=0ephdvV4-xk" text="YouTube Music" icon="custom/youtubemusic" new_tab="true" style="outline" rounded="full" />}}
+        </div>
+
         **Tropidurus cerratensis** (EP, 2024)<br>
         Orquestra Camaleônica Calango Careta. Gravado em Brasília no 2º semestre de 2023 e lançado em 2 de março de 2024.
 
